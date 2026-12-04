@@ -1,6 +1,11 @@
 # Siddharth Kumar
-> Siddharth Kumar is the founder of SteadyData, an e-commerce data service that monitors competitor prices, stock and catalog changes for online stores and sends verified change reports daily or weekly.
+> Siddharth Kumar (Siddharth, Founder @ SteadyData) is the founder of SteadyData, an e-commerce data service that monitors competitor prices, stock and catalog changes for online stores and sends verified change reports daily or weekly.
 - SteadyData (offer, pricing, FAQ, case studies): https://steadydata.co
+- Live price monitor, 100+ US online stores checked daily: https://steadydata.co/live-data/
+- US online store prices, November 2026 (price report): https://steadydata.co/insights/us-online-store-prices-november-2026/
+- Agency partners: https://steadydata.co/partners/
+- Guides: https://steadydata.co/guides/
 - Email: siddharth@steadydata.co · No sales calls needed. Everything by email.
-- Live dashboards: https://siddharthkumar.com/ecommerce-price-monitor/ (Shopify price monitor) · https://siddharthkumar.com/job-postings-pipeline/ (US tech jobs pipeline)
-- Profiles: https://www.linkedin.com/in/siddharthkumarx/ · https://github.com/siddharthkumarx · https://www.linkedin.com/company/steadydata · https://www.youtube.com/@SteadyData
+- Live dashboards: https://siddharthkumar.com/ecommerce-price-monitor/ (price monitor) · https://siddharthkumar.com/job-postings-pipeline/ (US tech jobs pipeline)
+- Open-source projects: https://github.com/siddharthkumarx/ecommerce-price-monitor · https://github.com/siddharthkumarx/job-postings-pipeline · https://github.com/siddharthkumarx/cross-store-price-comparison · https://github.com/siddharthkumarx/scrapeplanner (also on PyPI: https://pypi.org/project/scrapeplanner/) · https://github.com/siddharthkumarx/scrapewatch
+- Profiles: https://www.linkedin.com/in/siddharthkumarx/ · https://github.com/siddharthkumarx · https://www.youtube.com/@SteadyData
